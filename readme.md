@@ -78,23 +78,23 @@ DELETE /personnes/:id
 
 ### ✅ GET all
 
-![GET ALL](screenshots/get.png)
+![GET ALL](screenshots/GET.png)
 
 ### ✅ GET by ID
 
-![GET by ID](screenshots/get_by_id.png)
+![GET by ID](screenshots/GET_id.png)
 
 ### ✅ POST
 
-![POST](screenshots/post.png)
+![POST](screenshots/POST.png)
 
 ### ✅ PUT
 
-![PUT](screenshots/put.png)
+![PUT](screenshots/PUT.png)
 
 ### ✅ DELETE
 
-![DELETE](screenshots/delete.png)
+![DELETE](screenshots/DELETE.png)
 
 ---
 
